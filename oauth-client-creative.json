@@ -1,0 +1,17 @@
+{
+  "client_id": "https://cdn.jsdelivr.net/gh/GeronimoCastano/dsh-elevenlabs-oauth-client@main/oauth-client-creative.json",
+  "client_name": "DeepSeek Harness ElevenLabs MCP",
+  "client_uri": "https://github.com/GeronimoCastano",
+  "redirect_uris": [
+    "http://127.0.0.1:52689/mcp/oauth/callback/24efcd54788dbd55d8ed85f4b5c04f7f161ef5f81b54a75fa82b6da2055589e5"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none",
+  "scope": "text_to_speech speech_history_read flows image_video_generation voice_generation user_read"
+}
